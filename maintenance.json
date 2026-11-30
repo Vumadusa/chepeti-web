@@ -2,6 +2,10 @@
   "active": false,
   "until": null,
   "latestVersion": {
-    "android": "1.0.1"
+    "android": "1.0.2"
+  },
+  "notes": {
+    "uk": "ТЕСТ: нові нагадування й швидша синхронізація.",
+    "en": "TEST: new reminders and faster sync."
   }
 }
