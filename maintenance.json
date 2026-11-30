@@ -2,9 +2,6 @@
   "active": false,
   "until": null,
   "latestVersion": {
-    "android": "1.0.2"
-  },
-  "minVersion": {
-    "android": "1.0.2"
+    "android": "1.0.1"
   }
 }
