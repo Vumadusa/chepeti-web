@@ -1,5 +1,7 @@
 {
-  "active": false,
+  "active": true,
   "until": null,
-  "latestVersion": { "android": "1.0.1" }
+  "latestVersion": {
+    "android": "1.0.1"
+  }
 }
