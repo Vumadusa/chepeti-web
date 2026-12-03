@@ -274,7 +274,7 @@ def page(t: dict) -> str:
     btn_soon = f'<span class="btn btn-soon" aria-disabled="true"><img src="{ICON_APPLE}" alt="" width="20" height="20">{t["soon"]} <small>{t["soon_small"]}</small></span>'
     cells = t['cells']
     ld = {
-        '@context': 'https://schema.org', '@type': 'MobileApplication', 'name': 'Chepeti',
+        '@context': 'https://schema.org', '@type': 'MobileApplication', 'name': 'Chepeti', 'alternateName': ['Чепеті', 'Чепети', 'Chepeti app'],
         'operatingSystem': 'Android', 'applicationCategory': 'LifestyleApplication', 'inLanguage': ['uk', 'en'],
         'description': t['desc'], 'url': f"https://chepeti.com{t['root']}", 'installUrl': PLAY,
         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
@@ -416,7 +416,7 @@ def page(t: dict) -> str:
   <div class="foot-links">
     {''.join(f'<a href="{u}">{n}</a>' for n, u in t['foot'])}
     <a href="mailto:support@chepeti.com">support@chepeti.com</a>
-    <span class="copy">© 2026 Chepeti</span>
+    <span class="copy">© 2026 Chepeti{' (Чепеті)' if L == 'uk' else ''}</span>
   </div>
 </footer>
 <script src="{a}landing.js?v={ver("landing.js")}" defer></script>
