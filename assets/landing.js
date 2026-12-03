@@ -6,6 +6,14 @@
   }), { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
+  // Пункт меню розділу, який зараз на екрані (середня смуга вікна), підсвічується через aria-current.
+  const navLinks = [...document.querySelectorAll('.top nav a[href^="#"]')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    const a = navLinks.find(l => l.getAttribute('href') === '#' + e.target.id);
+    if (a) e.isIntersecting ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  navLinks.forEach(l => { const s = document.querySelector(l.getAttribute('href')); if (s) spy.observe(s); });
+
   const bar = document.querySelector('.top');
   const hero = document.querySelector('.tour-intro');
   if (bar && hero) new IntersectionObserver(([e]) => bar.classList.toggle('scrolled', !e.isIntersecting),

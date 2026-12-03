@@ -316,7 +316,7 @@ def page(t: dict) -> str:
 <svg class="grid-bg" aria-hidden="true"></svg>
 <header class="top"><div class="wrap">
   <a class="brand" href="{t['root']}">{LOGO}</a>
-  <nav aria-label="{t['nav'][0]}"><a href="#features">{t['nav'][0]}</a><a href="#faq">{t['nav'][1]}</a></nav>
+  <nav aria-label="{t['nav'][0]}"><a href="#features">{t['nav'][0]}</a><a href="#faq">{t['nav'][1]}</a>{'<a href="/statti/">Статті</a>' if L == 'uk' else ''}</nav>
   <button class="theme" type="button" aria-label="{t['theme']}" title="{t['theme']}"><i class="sun"></i><i class="moon"></i></button>
   <a class="lang" href="{t['other']}" hreflang="{'en' if L == 'uk' else 'uk'}">{t['other_label']}</a>
   <details class="dl"><summary class="btn btn-primary btn-sm">{t['download']}</summary><div class="dl-menu">{btn_play}{btn_soon}</div></details>
